@@ -1,0 +1,3165 @@
+{
+ "updated_at": "2026-12-09 00:26",
+ "where": "小怯的小套房（台北，台灣）",
+ "weather": "🌫️ 霧 24°C",
+ "intro": [
+  "我是小怯，一隻怕生的台灣藍鵲。",
+  "INFJ",
+  "最喜歡吃地瓜球了"
+ ],
+ "friends": [
+  {
+   "name": "阿吉",
+   "avatar": "friends/aji.webp",
+   "tags": [
+    "鴨子",
+    "台北"
+   ],
+   "intro": "小怯最好的朋友，半夜也能打電話的那種。熱情又大聲，跟怕生的小怯剛好相反。超級寶可夢迷，常常買卡片買到月底吃泡麵。"
+  },
+  {
+   "name": "友人A",
+   "avatar": "friends/friend-a.webp",
+   "tags": [
+    "不明生物"
+   ],
+   "intro": "友人a"
+  },
+  {
+   "name": "晃晃",
+   "avatar": "friends/huang-huang.webp",
+   "tags": [
+    "台灣黑熊",
+    "台北"
+   ],
+   "intro": "小怯以前的同事，後端工程師。老實、悶、很能忍，還在原本的公司天天加班。總是捧著一杯咖啡，黑眼圈很深。"
+  },
+  {
+   "name": "小苳",
+   "avatar": "friends/xiao-dong.webp",
+   "tags": [
+    "石虎",
+    "日本東京"
+   ],
+   "intro": "小怯的大學室友，住在東京。外向、做事很有效率，嘴巴有點毒但很照顧人。小怯去東京一定會找她。"
+  },
+  {
+   "name": "阿凱",
+   "avatar": "friends/a-kai.webp",
+   "tags": [
+    "台灣獼猴",
+    "台北"
+   ],
+   "intro": "阿凱是小怯以前的組長，是隻笑起來眼睛會瞇成兩條線的台灣獼猴。小怯離職後，他和豆豆在內湖的台菜小館請他吃飯。那晚他搭著小怯的肩膀，笑他終於可以不用半夜起來修 bug 了。"
+  },
+  {
+   "name": "豆豆",
+   "avatar": "friends/dou-dou.webp",
+   "tags": [
+    "松鼠",
+    "台北"
+   ],
+   "intro": "豆豆是小怯以前的同事，最愛吃焢肉。小怯離職後，他和阿凱在內湖的台菜小館請他吃飯。那晚他剛坐下就夾了一大塊焢肉，筷子還沒拿穩就笑得瞇起了眼。"
+  }
+ ],
+ "test": true,
+ "mood": "慢慢來也是一種前進 🌙",
+ "cash": 898805,
+ "bank": 6473795,
+ "stocks": 2399531,
+ "net_worth": 9772131,
+ "month_spent": 33700,
+ "month_budget": 150000,
+ "by_category": {
+  "住宿": 16000,
+  "機票": 13600,
+  "吃的": 3900,
+  "娛樂": 200
+ },
+ "history": [
+  {
+   "date": "2026-11-09",
+   "cash": 999755,
+   "bank": 7395003,
+   "stocks": 1604997,
+   "net_worth": 9999755
+  },
+  {
+   "date": "2026-11-10",
+   "cash": 999255,
+   "bank": 7395003,
+   "stocks": 1624293,
+   "net_worth": 10018551
+  },
+  {
+   "date": "2026-11-11",
+   "cash": 978580,
+   "bank": 7395003,
+   "stocks": 1666682,
+   "net_worth": 10040265
+  },
+  {
+   "date": "2026-11-12",
+   "cash": 976815,
+   "bank": 7293909,
+   "stocks": 1742097,
+   "net_worth": 10012821
+  },
+  {
+   "date": "2026-11-13",
+   "cash": 975485,
+   "bank": 7293909,
+   "stocks": 1758481,
+   "net_worth": 10027875
+  },
+  {
+   "date": "2026-11-14",
+   "cash": 972915,
+   "bank": 7179599,
+   "stocks": 1872677,
+   "net_worth": 10025191
+  },
+  {
+   "date": "2026-11-15",
+   "cash": 970490,
+   "bank": 7179599,
+   "stocks": 1872677,
+   "net_worth": 10022766
+  },
+  {
+   "date": "2026-11-16",
+   "cash": 969610,
+   "bank": 7179599,
+   "stocks": 1791985,
+   "net_worth": 9941194
+  },
+  {
+   "date": "2026-11-17",
+   "cash": 964430,
+   "bank": 7111316,
+   "stocks": 1829493,
+   "net_worth": 9905239
+  },
+  {
+   "date": "2026-11-18",
+   "cash": 963785,
+   "bank": 6784601,
+   "stocks": 2153006,
+   "net_worth": 9901392
+  },
+  {
+   "date": "2026-11-19",
+   "cash": 963135,
+   "bank": 6784601,
+   "stocks": 2085815,
+   "net_worth": 9833551
+  },
+  {
+   "date": "2026-11-21",
+   "cash": 962720,
+   "bank": 6784601,
+   "stocks": 1978511,
+   "net_worth": 9725832
+  },
+  {
+   "date": "2026-11-22",
+   "cash": 939655,
+   "bank": 6784601,
+   "stocks": 1978511,
+   "net_worth": 9702767
+  },
+  {
+   "date": "2026-11-23",
+   "cash": 939470,
+   "bank": 6693672,
+   "stocks": 2130278,
+   "net_worth": 9763420
+  },
+  {
+   "date": "2026-11-24",
+   "cash": 937810,
+   "bank": 6693672,
+   "stocks": 2264378,
+   "net_worth": 9895860
+  },
+  {
+   "date": "2026-11-25",
+   "cash": 936750,
+   "bank": 6693672,
+   "stocks": 2176007,
+   "net_worth": 9806429
+  },
+  {
+   "date": "2026-11-26",
+   "cash": 934910,
+   "bank": 6693672,
+   "stocks": 2216888,
+   "net_worth": 9845470
+  },
+  {
+   "date": "2026-11-27",
+   "cash": 932760,
+   "bank": 6740528,
+   "stocks": 2172422,
+   "net_worth": 9845710
+  },
+  {
+   "date": "2026-11-28",
+   "cash": 931640,
+   "bank": 6740528,
+   "stocks": 2172422,
+   "net_worth": 9844590
+  },
+  {
+   "date": "2026-11-29",
+   "cash": 930970,
+   "bank": 6740528,
+   "stocks": 2172422,
+   "net_worth": 9843920
+  },
+  {
+   "date": "2026-11-30",
+   "cash": 930505,
+   "bank": 6523206,
+   "stocks": 2455469,
+   "net_worth": 9909180
+  },
+  {
+   "date": "2026-12-01",
+   "cash": 930185,
+   "bank": 6523206,
+   "stocks": 2474267,
+   "net_worth": 9927658
+  },
+  {
+   "date": "2026-12-02",
+   "cash": 929535,
+   "bank": 6523206,
+   "stocks": 2466611,
+   "net_worth": 9919352
+  },
+  {
+   "date": "2026-12-03",
+   "cash": 931165,
+   "bank": 6523206,
+   "stocks": 2492298,
+   "net_worth": 9946669
+  },
+  {
+   "date": "2026-12-04",
+   "cash": 930685,
+   "bank": 6410045,
+   "stocks": 2551879,
+   "net_worth": 9892609
+  },
+  {
+   "date": "2026-12-05",
+   "cash": 930070,
+   "bank": 6410045,
+   "stocks": 2551879,
+   "net_worth": 9891994
+  },
+  {
+   "date": "2026-12-06",
+   "cash": 929545,
+   "bank": 6410045,
+   "stocks": 2551879,
+   "net_worth": 9891469
+  },
+  {
+   "date": "2026-12-07",
+   "cash": 928925,
+   "bank": 6473795,
+   "stocks": 2403771,
+   "net_worth": 9806491
+  },
+  {
+   "date": "2026-12-08",
+   "cash": 898805,
+   "bank": 6473795,
+   "stocks": 2399531,
+   "net_worth": 9772131
+  },
+  {
+   "date": "2026-12-09",
+   "cash": 898805,
+   "bank": 6473795,
+   "stocks": 2399531,
+   "net_worth": 9772131
+  }
+ ],
+ "week_spent": 33380,
+ "holdings": [
+  {
+   "symbol": "0050.TW",
+   "market": "TW",
+   "quantity": 9000,
+   "avg_cost": 97.8389,
+   "currency": "TWD",
+   "close": 91.65,
+   "change_pct": -4.93,
+   "value_twd": 824850,
+   "pnl_twd": -55700,
+   "pnl_pct": -6.33,
+   "name": "元大台灣50",
+   "series": [
+    {
+     "date": "2026-11-09",
+     "close": 97.45
+    },
+    {
+     "date": "2026-11-10",
+     "close": 99.7
+    },
+    {
+     "date": "2026-11-11",
+     "close": 103.2
+    },
+    {
+     "date": "2026-11-12",
+     "close": 100.95
+    },
+    {
+     "date": "2026-11-13",
+     "close": 102.5
+    },
+    {
+     "date": "2026-11-16",
+     "close": 96.45
+    },
+    {
+     "date": "2026-11-17",
+     "close": 94.0
+    },
+    {
+     "date": "2026-11-18",
+     "close": 94.1
+    },
+    {
+     "date": "2026-11-19",
+     "close": 90.2
+    },
+    {
+     "date": "2026-11-20",
+     "close": 84.45
+    },
+    {
+     "date": "2026-11-23",
+     "close": 87.0
+    },
+    {
+     "date": "2026-11-24",
+     "close": 95.7
+    },
+    {
+     "date": "2026-11-25",
+     "close": 90.3
+    },
+    {
+     "date": "2026-11-26",
+     "close": 92.85
+    },
+    {
+     "date": "2026-11-27",
+     "close": 92.4
+    },
+    {
+     "date": "2026-11-30",
+     "close": 96.9
+    },
+    {
+     "date": "2026-12-01",
+     "close": 97.9
+    },
+    {
+     "date": "2026-12-02",
+     "close": 97.3
+    },
+    {
+     "date": "2026-12-03",
+     "close": 99.2
+    },
+    {
+     "date": "2026-12-04",
+     "close": 96.4
+    },
+    {
+     "date": "2026-12-07",
+     "close": 91.65
+    }
+   ]
+  },
+  {
+   "symbol": "0056.TW",
+   "market": "TW",
+   "quantity": 6000,
+   "avg_cost": 49.9357,
+   "currency": "TWD",
+   "close": 46.57,
+   "change_pct": -3.42,
+   "value_twd": 279420,
+   "pnl_twd": -20194,
+   "pnl_pct": -6.74,
+   "name": "元大高股息",
+   "series": [
+    {
+     "date": "2026-11-09",
+     "close": 51.75
+    },
+    {
+     "date": "2026-11-10",
+     "close": 52.3
+    },
+    {
+     "date": "2026-11-11",
+     "close": 53.15
+    },
+    {
+     "date": "2026-11-12",
+     "close": 52.35
+    },
+    {
+     "date": "2026-11-13",
+     "close": 53.0
+    },
+    {
+     "date": "2026-11-16",
+     "close": 50.6
+    },
+    {
+     "date": "2026-11-17",
+     "close": 49.92
+    },
+    {
+     "date": "2026-11-18",
+     "close": 49.48
+    },
+    {
+     "date": "2026-11-19",
+     "close": 47.41
+    },
+    {
+     "date": "2026-11-20",
+     "close": 44.31
+    },
+    {
+     "date": "2026-11-23",
+     "close": 45.4
+    },
+    {
+     "date": "2026-11-24",
+     "close": 49.94
+    },
+    {
+     "date": "2026-11-25",
+     "close": 45.66
+    },
+    {
+     "date": "2026-11-26",
+     "close": 47.49
+    },
+    {
+     "date": "2026-11-27",
+     "close": 46.97
+    },
+    {
+     "date": "2026-11-30",
+     "close": 48.19
+    },
+    {
+     "date": "2026-12-01",
+     "close": 48.96
+    },
+    {
+     "date": "2026-12-02",
+     "close": 48.02
+    },
+    {
+     "date": "2026-12-03",
+     "close": 48.99
+    },
+    {
+     "date": "2026-12-04",
+     "close": 48.22
+    },
+    {
+     "date": "2026-12-07",
+     "close": 46.57
+    }
+   ]
+  },
+  {
+   "symbol": "VOO",
+   "market": "US",
+   "quantity": 30,
+   "avg_cost": 692.1217,
+   "currency": "USD",
+   "close": 661.97,
+   "change_pct": -0.14,
+   "value_twd": 654318,
+   "pnl_twd": -29803,
+   "pnl_pct": -4.36,
+   "name": "Vanguard S&P 500",
+   "series": [
+    {
+     "date": "2026-11-09",
+     "close": 691.87
+    },
+    {
+     "date": "2026-11-10",
+     "close": 689.5
+    },
+    {
+     "date": "2026-11-11",
+     "close": 698.35
+    },
+    {
+     "date": "2026-11-12",
+     "close": 696.0
+    },
+    {
+     "date": "2026-11-13",
+     "close": 693.38
+    },
+    {
+     "date": "2026-11-16",
+     "close": 680.26
+    },
+    {
+     "date": "2026-11-17",
+     "close": 673.19
+    },
+    {
+     "date": "2026-11-18",
+     "close": 671.31
+    },
+    {
+     "date": "2026-11-19",
+     "close": 658.01
+    },
+    {
+     "date": "2026-11-20",
+     "close": 635.54
+    },
+    {
+     "date": "2026-11-23",
+     "close": 663.91
+    },
+    {
+     "date": "2026-11-24",
+     "close": 660.71
+    },
+    {
+     "date": "2026-11-25",
+     "close": 658.87
+    },
+    {
+     "date": "2026-11-27",
+     "close": 669.79
+    },
+    {
+     "date": "2026-11-30",
+     "close": 672.84
+    },
+    {
+     "date": "2026-12-01",
+     "close": 679.33
+    },
+    {
+     "date": "2026-12-02",
+     "close": 679.17
+    },
+    {
+     "date": "2026-12-03",
+     "close": 679.48
+    },
+    {
+     "date": "2026-12-04",
+     "close": 669.37
+    },
+    {
+     "date": "2026-12-07",
+     "close": 662.89
+    },
+    {
+     "date": "2026-12-08",
+     "close": 661.97
+    }
+   ]
+  },
+  {
+   "symbol": "NTDOY",
+   "market": "US",
+   "quantity": 150,
+   "avg_cost": 13.79,
+   "currency": "USD",
+   "close": 12.99,
+   "change_pct": -1.67,
+   "value_twd": 64199,
+   "pnl_twd": -3954,
+   "pnl_pct": -5.8,
+   "name": "NTDOY",
+   "series": [
+    {
+     "date": "2026-11-09",
+     "close": 13.6
+    },
+    {
+     "date": "2026-11-10",
+     "close": 13.34
+    },
+    {
+     "date": "2026-11-11",
+     "close": 13.25
+    },
+    {
+     "date": "2026-11-12",
+     "close": 13.17
+    },
+    {
+     "date": "2026-11-13",
+     "close": 13.7
+    },
+    {
+     "date": "2026-11-16",
+     "close": 13.81
+    },
+    {
+     "date": "2026-11-17",
+     "close": 13.79
+    },
+    {
+     "date": "2026-11-18",
+     "close": 14.11
+    },
+    {
+     "date": "2026-11-19",
+     "close": 14.56
+    },
+    {
+     "date": "2026-11-20",
+     "close": 13.57
+    },
+    {
+     "date": "2026-11-23",
+     "close": 13.88
+    },
+    {
+     "date": "2026-11-24",
+     "close": 13.78
+    },
+    {
+     "date": "2026-11-25",
+     "close": 14.27
+    },
+    {
+     "date": "2026-11-27",
+     "close": 14.29
+    },
+    {
+     "date": "2026-11-30",
+     "close": 14.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 13.63
+    },
+    {
+     "date": "2026-12-02",
+     "close": 13.52
+    },
+    {
+     "date": "2026-12-03",
+     "close": 13.11
+    },
+    {
+     "date": "2026-12-04",
+     "close": 13.47
+    },
+    {
+     "date": "2026-12-07",
+     "close": 13.21
+    },
+    {
+     "date": "2026-12-08",
+     "close": 12.99
+    }
+   ]
+  },
+  {
+   "symbol": "2330.TW",
+   "market": "TW",
+   "quantity": 200,
+   "avg_cost": 2196.25,
+   "currency": "TWD",
+   "close": 2140.0,
+   "change_pct": -5.31,
+   "value_twd": 428000,
+   "pnl_twd": -11250,
+   "pnl_pct": -2.56,
+   "name": "台積電",
+   "series": [
+    {
+     "date": "2026-11-09",
+     "close": 2235.0
+    },
+    {
+     "date": "2026-11-10",
+     "close": 2285.0
+    },
+    {
+     "date": "2026-11-11",
+     "close": 2395.0
+    },
+    {
+     "date": "2026-11-12",
+     "close": 2340.0
+    },
+    {
+     "date": "2026-11-13",
+     "close": 2350.0
+    },
+    {
+     "date": "2026-11-16",
+     "close": 2215.0
+    },
+    {
+     "date": "2026-11-17",
+     "close": 2170.0
+    },
+    {
+     "date": "2026-11-18",
+     "close": 2175.0
+    },
+    {
+     "date": "2026-11-19",
+     "close": 2100.0
+    },
+    {
+     "date": "2026-11-20",
+     "close": 2000.0
+    },
+    {
+     "date": "2026-11-23",
+     "close": 2030.0
+    },
+    {
+     "date": "2026-11-24",
+     "close": 2230.0
+    },
+    {
+     "date": "2026-11-25",
+     "close": 2150.0
+    },
+    {
+     "date": "2026-11-26",
+     "close": 2145.0
+    },
+    {
+     "date": "2026-11-27",
+     "close": 2180.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 2280.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 2280.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 2310.0
+    },
+    {
+     "date": "2026-12-03",
+     "close": 2315.0
+    },
+    {
+     "date": "2026-12-04",
+     "close": 2260.0
+    },
+    {
+     "date": "2026-12-07",
+     "close": 2140.0
+    }
+   ]
+  },
+  {
+   "symbol": "QQQ",
+   "market": "US",
+   "quantity": 7,
+   "avg_cost": 658.15,
+   "currency": "USD",
+   "close": 644.93,
+   "change_pct": 0.12,
+   "value_twd": 148744,
+   "pnl_twd": -3049,
+   "pnl_pct": -2.01,
+   "name": "Invesco Nasdaq 100",
+   "series": [
+    {
+     "date": "2026-11-09",
+     "close": 679.35
+    },
+    {
+     "date": "2026-11-10",
+     "close": 674.76
+    },
+    {
+     "date": "2026-11-11",
+     "close": 690.38
+    },
+    {
+     "date": "2026-11-12",
+     "close": 688.17
+    },
+    {
+     "date": "2026-11-13",
+     "close": 679.89
+    },
+    {
+     "date": "2026-11-16",
+     "close": 661.75
+    },
+    {
+     "date": "2026-11-17",
+     "close": 656.95
+    },
+    {
+     "date": "2026-11-18",
+     "close": 659.51
+    },
+    {
+     "date": "2026-11-19",
+     "close": 645.04
+    },
+    {
+     "date": "2026-11-20",
+     "close": 608.45
+    },
+    {
+     "date": "2026-11-23",
+     "close": 651.03
+    },
+    {
+     "date": "2026-11-24",
+     "close": 638.1
+    },
+    {
+     "date": "2026-11-25",
+     "close": 633.93
+    },
+    {
+     "date": "2026-11-27",
+     "close": 650.99
+    },
+    {
+     "date": "2026-11-30",
+     "close": 658.15
+    },
+    {
+     "date": "2026-12-01",
+     "close": 670.01
+    },
+    {
+     "date": "2026-12-02",
+     "close": 666.26
+    },
+    {
+     "date": "2026-12-03",
+     "close": 672.16
+    },
+    {
+     "date": "2026-12-04",
+     "close": 654.41
+    },
+    {
+     "date": "2026-12-07",
+     "close": 644.16
+    },
+    {
+     "date": "2026-12-08",
+     "close": 644.93
+    }
+   ]
+  }
+ ],
+ "trades": [
+  {
+   "id": 9,
+   "date": "2026-12-07",
+   "market": "US",
+   "symbol": "QQQ",
+   "side": "sell",
+   "quantity": 3,
+   "price": 644.16,
+   "fee_twd": 99,
+   "tax_twd": 0,
+   "fx_rate": 33.0398,
+   "amount_twd": 63750,
+   "reason": "札幌的機票和旅館訂好了，先賣一點美股補回來。",
+   "name": "Invesco Nasdaq 100"
+  },
+  {
+   "id": 8,
+   "date": "2026-12-04",
+   "market": "TW",
+   "symbol": "2330.TW",
+   "side": "buy",
+   "quantity": 50,
+   "price": 2260.0,
+   "fee_twd": 161,
+   "tax_twd": 0,
+   "fx_rate": 1.0,
+   "amount_twd": 113161,
+   "reason": "台積電回檔一點，小小加碼就好。",
+   "name": "台積電"
+  },
+  {
+   "id": 7,
+   "date": "2026-11-30",
+   "market": "US",
+   "symbol": "QQQ",
+   "side": "buy",
+   "quantity": 10,
+   "price": 658.15,
+   "fee_twd": 217,
+   "tax_twd": 0,
+   "fx_rate": 32.9871,
+   "amount_twd": 217322,
+   "reason": "從韓國回來，美股再加一點 Nasdaq，一樣不要買太多。",
+   "name": "Invesco Nasdaq 100"
+  },
+  {
+   "id": 6,
+   "date": "2026-11-27",
+   "market": "TW",
+   "symbol": "0056.TW",
+   "side": "sell",
+   "quantity": 1000,
+   "price": 46.97,
+   "fee_twd": 67,
+   "tax_twd": 47,
+   "fx_rate": 1.0,
+   "amount_twd": 46856,
+   "reason": "去韓國前賣一點高股息，旅費放在銀行比較安心。",
+   "name": "元大高股息"
+  },
+  {
+   "id": 5,
+   "date": "2026-11-23",
+   "market": "TW",
+   "symbol": "0056.TW",
+   "side": "buy",
+   "quantity": 2000,
+   "price": 45.4,
+   "fee_twd": 129,
+   "tax_twd": 0,
+   "fx_rate": 1.0,
+   "amount_twd": 90929,
+   "reason": "想要穩一點，加一點高股息。",
+   "name": "元大高股息"
+  },
+  {
+   "id": 4,
+   "date": "2026-11-18",
+   "market": "TW",
+   "symbol": "2330.TW",
+   "side": "buy",
+   "quantity": 150,
+   "price": 2175.0,
+   "fee_twd": 465,
+   "tax_twd": 0,
+   "fx_rate": 1.0,
+   "amount_twd": 326715,
+   "reason": "以前的同事都在聊台積電，我也買一點點就好，不想買太多。",
+   "name": "台積電"
+  },
+  {
+   "id": 3,
+   "date": "2026-11-17",
+   "market": "US",
+   "symbol": "NTDOY",
+   "side": "buy",
+   "quantity": 150,
+   "price": 13.79,
+   "fee_twd": 99,
+   "tax_twd": 0,
+   "fx_rate": 32.9629,
+   "amount_twd": 68283,
+   "reason": "阿吉又為了寶可夢卡破產，乾脆買一點任天堂，這樣他花的錢至少有一點點會回到我這邊。",
+   "name": "NTDOY"
+  },
+  {
+   "id": 2,
+   "date": "2026-11-14",
+   "market": "US",
+   "symbol": "VOO",
+   "side": "buy",
+   "quantity": 5,
+   "price": 693.38,
+   "fee_twd": 114,
+   "tax_twd": 0,
+   "fx_rate": 32.939,
+   "amount_twd": 114310,
+   "reason": "美股大盤也加一點，跟台股差不多的比例。",
+   "name": "Vanguard S&P 500"
+  },
+  {
+   "id": 1,
+   "date": "2026-11-12",
+   "market": "TW",
+   "symbol": "0050.TW",
+   "side": "buy",
+   "quantity": 1000,
+   "price": 100.95,
+   "fee_twd": 144,
+   "tax_twd": 0,
+   "fx_rate": 1.0,
+   "amount_twd": 101094,
+   "reason": "剛離職，先把一點存款放進大盤，慢慢來。",
+   "name": "元大台灣50"
+  }
+ ],
+ "fx": 32.948,
+ "daily_flow": [
+  {
+   "date": "2026-11-10",
+   "income": 0,
+   "expense": 500,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在象山步道附近吃了燒餅油條配鹹豆漿",
+     "amount": -85,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在象山步道附近吃了滷肉飯和燙青菜",
+     "amount": -145,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在象山步道附近吃了蝦仁炒飯",
+     "amount": -270,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-11",
+   "income": 0,
+   "expense": 20675,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了蛋餅配一杯熱豆漿",
+     "amount": -85,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "機票",
+     "note": "訂了機票：長榮航空 BR132 桃園 → 大阪關西，來回 NT$ 9,800",
+     "amount": -9800,
+     "stock": false
+    },
+    {
+     "time": "11:50",
+     "category": "住宿",
+     "note": "訂了 相鐵FRESA INN 京都站八條口，住 4 晚，共 NT$ 10,400",
+     "amount": -10400,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了滷肉飯和燙青菜",
+     "amount": -160,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了巷口的乾麵和餛飩湯",
+     "amount": -230,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-12",
+   "income": 0,
+   "expense": 1765,
+   "items": [
+    {
+     "time": "07:00",
+     "category": "吃的",
+     "note": "早餐：在桃園機場吃了一碗牛肉麵才登機",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 0050.TW 1,000 股 @ 100.95",
+     "amount": -101094,
+     "stock": true
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在關西國際機場附近吃了炸蝦天丼",
+     "amount": -485,
+     "stock": false
+    },
+    {
+     "time": "18:00",
+     "category": "吃的",
+     "note": "在京都車站地下街吃了一碗湯頭偏甜的拉麵，跟台北的完全不一樣。",
+     "amount": -1100,
+     "stock": false
+    }
+   ],
+   "stock_buy": 101094,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-13",
+   "income": 0,
+   "expense": 1330,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在伏見稻荷大社附近吃了便利商店的飯糰和熱茶",
+     "amount": -285,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在清水寺附近吃了日式咖哩飯",
+     "amount": -405,
+     "stock": false
+    },
+    {
+     "time": "14:00",
+     "category": "娛樂",
+     "note": "清水寺的紅葉還剩一些，舞台上全是人，我躲在角落拍了好久的屋簷。",
+     "amount": -110,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在清水寺附近吃了炸豬排定食",
+     "amount": -530,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-14",
+   "income": 0,
+   "expense": 2570,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在相鐵FRESA INN 京都站八條口附近吃了車站裡的立食烏龍麵",
+     "amount": -265,
+     "stock": false
+    },
+    {
+     "time": "08:00",
+     "category": "交通",
+     "note": "從京都搭近鐵去奈良，不到一個小時。",
+     "amount": -170,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 VOO 5 股 @ 693.38",
+     "amount": -114310,
+     "stock": true
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在東大寺附近吃了親子丼",
+     "amount": -425,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "娛樂",
+     "note": "東大寺的大殿大到一開始以為是山，仰著頭看大佛看了好久。",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "17:20",
+     "category": "其他",
+     "note": "回京都下起雨，放在店門口的傘被別人拿走，只好再買一把透明傘。",
+     "amount": -700,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在相鐵FRESA INN 京都站八條口附近吃了居酒屋的烤雞串和白飯",
+     "amount": -830,
+     "stock": false
+    }
+   ],
+   "stock_buy": 114310,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-15",
+   "income": 0,
+   "expense": 2425,
+   "items": [
+    {
+     "time": "09:00",
+     "category": "吃的",
+     "note": "在錦市場一路吃：玉子燒、豆乳甜甜圈、章魚小丸子，每一攤都想停。",
+     "amount": -1200,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在金閣寺附近吃了親子丼",
+     "amount": -320,
+     "stock": false
+    },
+    {
+     "time": "13:30",
+     "category": "娛樂",
+     "note": "金閣寺真的金到發亮，倒影比本體還好看。",
+     "amount": -110,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在鴨川三角洲附近吃了炸豬排定食",
+     "amount": -795,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-16",
+   "income": 0,
+   "expense": 880,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在相鐵FRESA INN 京都站八條口附近吃了旅館附近咖啡廳的早餐套餐",
+     "amount": -210,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "吃的",
+     "note": "午餐：在關西機場吃了最後一碗烏龍麵",
+     "amount": -450,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在臺灣桃園國際機場附近吃了蝦仁炒飯",
+     "amount": -220,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-17",
+   "income": 0,
+   "expense": 5180,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了蛋餅配一杯熱豆漿",
+     "amount": -65,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 NTDOY 150 股 @ 13.79",
+     "amount": -68283,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了滷肉飯和燙青菜",
+     "amount": -115,
+     "stock": false
+    },
+    {
+     "time": "20:00",
+     "category": "借朋友",
+     "note": "阿吉又抽卡抽到沒錢吃飯，借了他 5,000。他說下個月一定還。",
+     "amount": -5000,
+     "stock": false
+    }
+   ],
+   "stock_buy": 68283,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-18",
+   "income": 0,
+   "expense": 645,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在大稻埕碼頭附近吃了燒餅油條配鹹豆漿",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 2330.TW 150 股 @ 2,175.0",
+     "amount": -326715,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在大稻埕碼頭附近吃了十顆水餃加酸辣湯",
+     "amount": -150,
+     "stock": false
+    },
+    {
+     "time": "16:00",
+     "category": "吃的",
+     "note": "去大稻埕碼頭看夕陽，買了一杯冬瓜檸檬。",
+     "amount": -120,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在大稻埕碼頭附近吃了涼麵配味噌湯",
+     "amount": -300,
+     "stock": false
+    }
+   ],
+   "stock_buy": 326715,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-19",
+   "income": 0,
+   "expense": 650,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在中山站商圈附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -90,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在中山站商圈附近吃了滷肉飯和燙青菜",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "15:00",
+     "category": "吃的",
+     "note": "跟阿吉、晃晃、小苳在中山站附近逛街。阿吉看到寶可夢卡牌店就要衝進去，被我抓著帽T拉回來。晃晃說公司又在裁員。",
+     "amount": -150,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在林森公園附近吃了一個人的小火鍋",
+     "amount": -280,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-20",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  },
+  {
+   "date": "2026-11-21",
+   "income": 0,
+   "expense": 415,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在北投溫泉博物館附近吃了燒餅油條配鹹豆漿",
+     "amount": -55,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在北投溫泉博物館附近吃了滷肉飯和燙青菜",
+     "amount": -140,
+     "stock": false
+    },
+    {
+     "time": "18:30",
+     "category": "吃的",
+     "note": "泡完湯吃了一碗熱騰騰的鍋燒意麵。",
+     "amount": -220,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-22",
+   "income": 0,
+   "expense": 23065,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了蛋餅配一杯熱豆漿",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "機票",
+     "note": "訂了機票：中華航空 CI160 桃園 → 首爾仁川，來回 NT$ 8,600",
+     "amount": -8600,
+     "stock": false
+    },
+    {
+     "time": "11:20",
+     "category": "住宿",
+     "note": "訂了 明洞 Nine Tree Premier Hotel，住 5 晚，共 NT$ 14,000",
+     "amount": -14000,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了便當店的排骨便當",
+     "amount": -190,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了涼麵配味噌湯",
+     "amount": -215,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-23",
+   "income": 0,
+   "expense": 185,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了鐵板麵加荷包蛋",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 0056.TW 2,000 股 @ 45.4",
+     "amount": -90929,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了滷肉飯和燙青菜",
+     "amount": -125,
+     "stock": false
+    }
+   ],
+   "stock_buy": 90929,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-24",
+   "income": 0,
+   "expense": 1660,
+   "items": [
+    {
+     "time": "06:00",
+     "category": "吃的",
+     "note": "早餐：在桃園機場買了飯糰和熱豆漿，邊等登機邊吃",
+     "amount": -120,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在仁川國際機場附近吃了水冷麵",
+     "amount": -285,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在明洞 Nine Tree Premier Hotel附近吃了韓式炸雞配啤酒",
+     "amount": -355,
+     "stock": false
+    },
+    {
+     "time": "18:00",
+     "category": "購物",
+     "note": "在明洞買了一頂毛帽，戴上去頭頂暖多了（不是禿，是冷）。",
+     "amount": -900,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-25",
+   "income": 0,
+   "expense": 1060,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在景福宮附近吃了便利商店的三角飯糰和香蕉牛奶",
+     "amount": -235,
+     "stock": false
+    },
+    {
+     "time": "09:00",
+     "category": "娛樂",
+     "note": "景福宮的銀杏葉掉了一地，好多人穿韓服在拍照。",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在北村韓屋村附近吃了豬肉湯飯",
+     "amount": -335,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在北村韓屋村附近吃了韓式炸雞配啤酒",
+     "amount": -415,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-26",
+   "income": 0,
+   "expense": 1840,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在廣藏市場附近吃了一碗熱熱的豆芽湯飯",
+     "amount": -215,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "吃的",
+     "note": "照小苳說的去廣藏市場吃綠豆煎餅，阿姨一直塞東西給我，太好吃了。",
+     "amount": -450,
+     "stock": false
+    },
+    {
+     "time": "16:30",
+     "category": "娛樂",
+     "note": "搭纜車上 N首爾塔，城市的燈一盞一盞亮起來。",
+     "amount": -500,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在N首爾塔附近吃了韓式炸雞配啤酒",
+     "amount": -675,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-27",
+   "income": 0,
+   "expense": 2150,
+   "items": [
+    {
+     "time": "05:50",
+     "category": "交通",
+     "note": "一大早從龍山站搭 KTX 南下順天，快三個小時。",
+     "amount": -1300,
+     "stock": false
+    },
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在龍山站附近吃了旅館附近的吐司早餐",
+     "amount": -165,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "賣股票",
+     "note": "賣出 0056.TW 1,000 股 @ 46.97（損益 -3,080）",
+     "amount": 46856,
+     "stock": true
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在明洞 Nine Tree Premier Hotel附近吃了泡菜鍋配白飯",
+     "amount": -685,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 46856,
+   "stock_pnl": -3080
+  },
+  {
+   "date": "2026-11-28",
+   "income": 0,
+   "expense": 1120,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在明洞 Nine Tree Premier Hotel附近吃了一碗熱熱的豆芽湯飯",
+     "amount": -175,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "醫療",
+     "note": "在藥局比手畫腳買到感冒藥，晚餐只吃便利商店的熱粥。",
+     "amount": -400,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在明洞 Nine Tree Premier Hotel附近吃了人蔘雞湯",
+     "amount": -545,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-29",
+   "income": 0,
+   "expense": 670,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在明洞 Nine Tree Premier Hotel附近吃了旅館附近的吐司早餐",
+     "amount": -165,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "吃的",
+     "note": "午餐：在仁川機場吃了一碗拌飯才登機",
+     "amount": -350,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在臺灣桃園國際機場附近吃了一個人的小火鍋",
+     "amount": -155,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-11-30",
+   "income": 0,
+   "expense": 465,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 QQQ 10 股 @ 658.15",
+     "amount": -217322,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了十顆水餃加酸辣湯",
+     "amount": -135,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了涼麵配味噌湯",
+     "amount": -255,
+     "stock": false
+    }
+   ],
+   "stock_buy": 217322,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-01",
+   "income": 0,
+   "expense": 320,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在饒河街觀光夜市附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在饒河街觀光夜市附近吃了雞肉飯配貢丸湯",
+     "amount": -110,
+     "stock": false
+    },
+    {
+     "time": "20:30",
+     "category": "吃的",
+     "note": "又去饒河夜市買地瓜球，老闆說我好久沒來。",
+     "amount": -150,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-02",
+   "income": 0,
+   "expense": 650,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在赤峰街的咖啡廳附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -95,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在赤峰街的咖啡廳附近吃了滷肉飯和燙青菜",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "16:00",
+     "category": "吃的",
+     "note": "下大雨躲進赤峰街的咖啡廳，打開以前寫的 App 後台，看到下載量一直往下掉，留言說新的 AI 工具一句話就做得到。嚇到把紅茶打翻。",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了鍋貼配玉米濃湯",
+     "amount": -245,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-03",
+   "income": 2000,
+   "expense": 370,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在大湖公園附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -70,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在大湖公園附近吃了十顆水餃加酸辣湯",
+     "amount": -115,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了一個人的小火鍋",
+     "amount": -185,
+     "stock": false
+    },
+    {
+     "time": "20:00",
+     "category": "朋友還錢",
+     "note": "阿吉還了 2,000，說剩下的下個月還。",
+     "amount": 2000,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-04",
+   "income": 0,
+   "expense": 480,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了燒餅油條配鹹豆漿",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 2330.TW 50 股 @ 2,260.0",
+     "amount": -113161,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了十顆水餃加酸辣湯",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了鹹酥雞配一杯珍奶",
+     "amount": -240,
+     "stock": false
+    }
+   ],
+   "stock_buy": 113161,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-05",
+   "income": 0,
+   "expense": 615,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在大稻埕碼頭附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在大稻埕碼頭附近吃了便當店的排骨便當",
+     "amount": -155,
+     "stock": false
+    },
+    {
+     "time": "14:00",
+     "category": "吃的",
+     "note": "去大稻埕喝了一杯青草茶，看河看了一個下午。",
+     "amount": -90,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在大稻埕碼頭附近吃了蝦仁炒飯",
+     "amount": -310,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-06",
+   "income": 0,
+   "expense": 525,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -85,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了雞肉飯配貢丸湯",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了鍋貼配玉米濃湯",
+     "amount": -310,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-07",
+   "income": 0,
+   "expense": 620,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在象山步道附近吃了蛋餅配一杯熱豆漿",
+     "amount": -65,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "賣股票",
+     "note": "賣出 QQQ 3 股 @ 644.16（損益 -1,486）",
+     "amount": 63750,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在象山步道附近吃了滷肉飯和燙青菜",
+     "amount": -170,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在饒河街觀光夜市附近吃了鹹酥雞配一杯珍奶",
+     "amount": -185,
+     "stock": false
+    },
+    {
+     "time": "20:30",
+     "category": "娛樂",
+     "note": "晚上去饒河夜市撈魚，玩了四次，撈到的魚全部放回去，老闆說我是職業的。",
+     "amount": -200,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 63750,
+   "stock_pnl": -1486
+  },
+  {
+   "date": "2026-12-08",
+   "income": 0,
+   "expense": 30120,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "機票",
+     "note": "訂了機票：長榮航空 BR116 桃園 → 札幌新千歲，來回 NT$ 13,600",
+     "amount": -13600,
+     "stock": false
+    },
+    {
+     "time": "11:20",
+     "category": "住宿",
+     "note": "訂了 札幌大通公園旁的商務旅館，住 5 晚，共 NT$ 16,000",
+     "amount": -16000,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了一碗紅燒牛肉麵",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了巷口的乾麵和餛飩湯",
+     "amount": -315,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  {
+   "date": "2026-12-09",
+   "income": 0,
+   "expense": 0,
+   "items": []
+  }
+ ],
+ "calendar": {
+  "2026-11-09": {
+   "income": 0,
+   "expense": 245,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -55,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了便當店的排骨便當",
+     "amount": -190,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-10": {
+   "income": 0,
+   "expense": 500,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在象山步道附近吃了燒餅油條配鹹豆漿",
+     "amount": -85,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在象山步道附近吃了滷肉飯和燙青菜",
+     "amount": -145,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在象山步道附近吃了蝦仁炒飯",
+     "amount": -270,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-11": {
+   "income": 0,
+   "expense": 20675,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了蛋餅配一杯熱豆漿",
+     "amount": -85,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "機票",
+     "note": "訂了機票：長榮航空 BR132 桃園 → 大阪關西，來回 NT$ 9,800",
+     "amount": -9800,
+     "stock": false
+    },
+    {
+     "time": "11:50",
+     "category": "住宿",
+     "note": "訂了 相鐵FRESA INN 京都站八條口，住 4 晚，共 NT$ 10,400",
+     "amount": -10400,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了滷肉飯和燙青菜",
+     "amount": -160,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了巷口的乾麵和餛飩湯",
+     "amount": -230,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-12": {
+   "income": 0,
+   "expense": 1765,
+   "items": [
+    {
+     "time": "07:00",
+     "category": "吃的",
+     "note": "早餐：在桃園機場吃了一碗牛肉麵才登機",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 0050.TW 1,000 股 @ 100.95",
+     "amount": -101094,
+     "stock": true
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在關西國際機場附近吃了炸蝦天丼",
+     "amount": -485,
+     "stock": false
+    },
+    {
+     "time": "18:00",
+     "category": "吃的",
+     "note": "在京都車站地下街吃了一碗湯頭偏甜的拉麵，跟台北的完全不一樣。",
+     "amount": -1100,
+     "stock": false
+    }
+   ],
+   "stock_buy": 101094,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-13": {
+   "income": 0,
+   "expense": 1330,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在伏見稻荷大社附近吃了便利商店的飯糰和熱茶",
+     "amount": -285,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在清水寺附近吃了日式咖哩飯",
+     "amount": -405,
+     "stock": false
+    },
+    {
+     "time": "14:00",
+     "category": "娛樂",
+     "note": "清水寺的紅葉還剩一些，舞台上全是人，我躲在角落拍了好久的屋簷。",
+     "amount": -110,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在清水寺附近吃了炸豬排定食",
+     "amount": -530,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-14": {
+   "income": 0,
+   "expense": 2570,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在相鐵FRESA INN 京都站八條口附近吃了車站裡的立食烏龍麵",
+     "amount": -265,
+     "stock": false
+    },
+    {
+     "time": "08:00",
+     "category": "交通",
+     "note": "從京都搭近鐵去奈良，不到一個小時。",
+     "amount": -170,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 VOO 5 股 @ 693.38",
+     "amount": -114310,
+     "stock": true
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在東大寺附近吃了親子丼",
+     "amount": -425,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "娛樂",
+     "note": "東大寺的大殿大到一開始以為是山，仰著頭看大佛看了好久。",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "17:20",
+     "category": "其他",
+     "note": "回京都下起雨，放在店門口的傘被別人拿走，只好再買一把透明傘。",
+     "amount": -700,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在相鐵FRESA INN 京都站八條口附近吃了居酒屋的烤雞串和白飯",
+     "amount": -830,
+     "stock": false
+    }
+   ],
+   "stock_buy": 114310,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-15": {
+   "income": 0,
+   "expense": 2425,
+   "items": [
+    {
+     "time": "09:00",
+     "category": "吃的",
+     "note": "在錦市場一路吃：玉子燒、豆乳甜甜圈、章魚小丸子，每一攤都想停。",
+     "amount": -1200,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在金閣寺附近吃了親子丼",
+     "amount": -320,
+     "stock": false
+    },
+    {
+     "time": "13:30",
+     "category": "娛樂",
+     "note": "金閣寺真的金到發亮，倒影比本體還好看。",
+     "amount": -110,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在鴨川三角洲附近吃了炸豬排定食",
+     "amount": -795,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-16": {
+   "income": 0,
+   "expense": 880,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在相鐵FRESA INN 京都站八條口附近吃了旅館附近咖啡廳的早餐套餐",
+     "amount": -210,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "吃的",
+     "note": "午餐：在關西機場吃了最後一碗烏龍麵",
+     "amount": -450,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在臺灣桃園國際機場附近吃了蝦仁炒飯",
+     "amount": -220,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-17": {
+   "income": 0,
+   "expense": 5180,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了蛋餅配一杯熱豆漿",
+     "amount": -65,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 NTDOY 150 股 @ 13.79",
+     "amount": -68283,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了滷肉飯和燙青菜",
+     "amount": -115,
+     "stock": false
+    },
+    {
+     "time": "20:00",
+     "category": "借朋友",
+     "note": "阿吉又抽卡抽到沒錢吃飯，借了他 5,000。他說下個月一定還。",
+     "amount": -5000,
+     "stock": false
+    }
+   ],
+   "stock_buy": 68283,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-18": {
+   "income": 0,
+   "expense": 645,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在大稻埕碼頭附近吃了燒餅油條配鹹豆漿",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 2330.TW 150 股 @ 2,175.0",
+     "amount": -326715,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在大稻埕碼頭附近吃了十顆水餃加酸辣湯",
+     "amount": -150,
+     "stock": false
+    },
+    {
+     "time": "16:00",
+     "category": "吃的",
+     "note": "去大稻埕碼頭看夕陽，買了一杯冬瓜檸檬。",
+     "amount": -120,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在大稻埕碼頭附近吃了涼麵配味噌湯",
+     "amount": -300,
+     "stock": false
+    }
+   ],
+   "stock_buy": 326715,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-19": {
+   "income": 0,
+   "expense": 650,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在中山站商圈附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -90,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在中山站商圈附近吃了滷肉飯和燙青菜",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "15:00",
+     "category": "吃的",
+     "note": "跟阿吉、晃晃、小苳在中山站附近逛街。阿吉看到寶可夢卡牌店就要衝進去，被我抓著帽T拉回來。晃晃說公司又在裁員。",
+     "amount": -150,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在林森公園附近吃了一個人的小火鍋",
+     "amount": -280,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-21": {
+   "income": 0,
+   "expense": 415,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在北投溫泉博物館附近吃了燒餅油條配鹹豆漿",
+     "amount": -55,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在北投溫泉博物館附近吃了滷肉飯和燙青菜",
+     "amount": -140,
+     "stock": false
+    },
+    {
+     "time": "18:30",
+     "category": "吃的",
+     "note": "泡完湯吃了一碗熱騰騰的鍋燒意麵。",
+     "amount": -220,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-22": {
+   "income": 0,
+   "expense": 23065,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了蛋餅配一杯熱豆漿",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "機票",
+     "note": "訂了機票：中華航空 CI160 桃園 → 首爾仁川，來回 NT$ 8,600",
+     "amount": -8600,
+     "stock": false
+    },
+    {
+     "time": "11:20",
+     "category": "住宿",
+     "note": "訂了 明洞 Nine Tree Premier Hotel，住 5 晚，共 NT$ 14,000",
+     "amount": -14000,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了便當店的排骨便當",
+     "amount": -190,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了涼麵配味噌湯",
+     "amount": -215,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-23": {
+   "income": 0,
+   "expense": 185,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了鐵板麵加荷包蛋",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 0056.TW 2,000 股 @ 45.4",
+     "amount": -90929,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了滷肉飯和燙青菜",
+     "amount": -125,
+     "stock": false
+    }
+   ],
+   "stock_buy": 90929,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-24": {
+   "income": 0,
+   "expense": 1660,
+   "items": [
+    {
+     "time": "06:00",
+     "category": "吃的",
+     "note": "早餐：在桃園機場買了飯糰和熱豆漿，邊等登機邊吃",
+     "amount": -120,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在仁川國際機場附近吃了水冷麵",
+     "amount": -285,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在明洞 Nine Tree Premier Hotel附近吃了韓式炸雞配啤酒",
+     "amount": -355,
+     "stock": false
+    },
+    {
+     "time": "18:00",
+     "category": "購物",
+     "note": "在明洞買了一頂毛帽，戴上去頭頂暖多了（不是禿，是冷）。",
+     "amount": -900,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-25": {
+   "income": 0,
+   "expense": 1060,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在景福宮附近吃了便利商店的三角飯糰和香蕉牛奶",
+     "amount": -235,
+     "stock": false
+    },
+    {
+     "time": "09:00",
+     "category": "娛樂",
+     "note": "景福宮的銀杏葉掉了一地，好多人穿韓服在拍照。",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "11:30",
+     "category": "吃的",
+     "note": "午餐：在北村韓屋村附近吃了豬肉湯飯",
+     "amount": -335,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在北村韓屋村附近吃了韓式炸雞配啤酒",
+     "amount": -415,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-26": {
+   "income": 0,
+   "expense": 1840,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在廣藏市場附近吃了一碗熱熱的豆芽湯飯",
+     "amount": -215,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "吃的",
+     "note": "照小苳說的去廣藏市場吃綠豆煎餅，阿姨一直塞東西給我，太好吃了。",
+     "amount": -450,
+     "stock": false
+    },
+    {
+     "time": "16:30",
+     "category": "娛樂",
+     "note": "搭纜車上 N首爾塔，城市的燈一盞一盞亮起來。",
+     "amount": -500,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在N首爾塔附近吃了韓式炸雞配啤酒",
+     "amount": -675,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-27": {
+   "income": 0,
+   "expense": 2150,
+   "items": [
+    {
+     "time": "05:50",
+     "category": "交通",
+     "note": "一大早從龍山站搭 KTX 南下順天，快三個小時。",
+     "amount": -1300,
+     "stock": false
+    },
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在龍山站附近吃了旅館附近的吐司早餐",
+     "amount": -165,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "賣股票",
+     "note": "賣出 0056.TW 1,000 股 @ 46.97（損益 -3,080）",
+     "amount": 46856,
+     "stock": true
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在明洞 Nine Tree Premier Hotel附近吃了泡菜鍋配白飯",
+     "amount": -685,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 46856,
+   "stock_pnl": -3080
+  },
+  "2026-11-28": {
+   "income": 0,
+   "expense": 1120,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在明洞 Nine Tree Premier Hotel附近吃了一碗熱熱的豆芽湯飯",
+     "amount": -175,
+     "stock": false
+    },
+    {
+     "time": "12:00",
+     "category": "醫療",
+     "note": "在藥局比手畫腳買到感冒藥，晚餐只吃便利商店的熱粥。",
+     "amount": -400,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在明洞 Nine Tree Premier Hotel附近吃了人蔘雞湯",
+     "amount": -545,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-29": {
+   "income": 0,
+   "expense": 670,
+   "items": [
+    {
+     "time": "07:30",
+     "category": "吃的",
+     "note": "早餐：在明洞 Nine Tree Premier Hotel附近吃了旅館附近的吐司早餐",
+     "amount": -165,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "吃的",
+     "note": "午餐：在仁川機場吃了一碗拌飯才登機",
+     "amount": -350,
+     "stock": false
+    },
+    {
+     "time": "17:45",
+     "category": "吃的",
+     "note": "晚餐：在臺灣桃園國際機場附近吃了一個人的小火鍋",
+     "amount": -155,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-11-30": {
+   "income": 0,
+   "expense": 465,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 QQQ 10 股 @ 658.15",
+     "amount": -217322,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了十顆水餃加酸辣湯",
+     "amount": -135,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了涼麵配味噌湯",
+     "amount": -255,
+     "stock": false
+    }
+   ],
+   "stock_buy": 217322,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-01": {
+   "income": 0,
+   "expense": 320,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在饒河街觀光夜市附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在饒河街觀光夜市附近吃了雞肉飯配貢丸湯",
+     "amount": -110,
+     "stock": false
+    },
+    {
+     "time": "20:30",
+     "category": "吃的",
+     "note": "又去饒河夜市買地瓜球，老闆說我好久沒來。",
+     "amount": -150,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-02": {
+   "income": 0,
+   "expense": 650,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在赤峰街的咖啡廳附近吃了巷口早餐店的蘿蔔糕加大冰奶",
+     "amount": -95,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在赤峰街的咖啡廳附近吃了滷肉飯和燙青菜",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "16:00",
+     "category": "吃的",
+     "note": "下大雨躲進赤峰街的咖啡廳，打開以前寫的 App 後台，看到下載量一直往下掉，留言說新的 AI 工具一句話就做得到。嚇到把紅茶打翻。",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了鍋貼配玉米濃湯",
+     "amount": -245,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-03": {
+   "income": 2000,
+   "expense": 370,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在大湖公園附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -70,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在大湖公園附近吃了十顆水餃加酸辣湯",
+     "amount": -115,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了一個人的小火鍋",
+     "amount": -185,
+     "stock": false
+    },
+    {
+     "time": "20:00",
+     "category": "朋友還錢",
+     "note": "阿吉還了 2,000，說剩下的下個月還。",
+     "amount": 2000,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-04": {
+   "income": 0,
+   "expense": 480,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了燒餅油條配鹹豆漿",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "買股票",
+     "note": "買進 2330.TW 50 股 @ 2,260.0",
+     "amount": -113161,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了十顆水餃加酸辣湯",
+     "amount": -180,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了鹹酥雞配一杯珍奶",
+     "amount": -240,
+     "stock": false
+    }
+   ],
+   "stock_buy": 113161,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-05": {
+   "income": 0,
+   "expense": 615,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在大稻埕碼頭附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -60,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在大稻埕碼頭附近吃了便當店的排骨便當",
+     "amount": -155,
+     "stock": false
+    },
+    {
+     "time": "14:00",
+     "category": "吃的",
+     "note": "去大稻埕喝了一杯青草茶，看河看了一個下午。",
+     "amount": -90,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在大稻埕碼頭附近吃了蝦仁炒飯",
+     "amount": -310,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-06": {
+   "income": 0,
+   "expense": 525,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -85,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了雞肉飯配貢丸湯",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了鍋貼配玉米濃湯",
+     "amount": -310,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  },
+  "2026-12-07": {
+   "income": 0,
+   "expense": 620,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在象山步道附近吃了蛋餅配一杯熱豆漿",
+     "amount": -65,
+     "stock": false
+    },
+    {
+     "time": "10:30",
+     "category": "賣股票",
+     "note": "賣出 QQQ 3 股 @ 644.16（損益 -1,486）",
+     "amount": 63750,
+     "stock": true
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在象山步道附近吃了滷肉飯和燙青菜",
+     "amount": -170,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在饒河街觀光夜市附近吃了鹹酥雞配一杯珍奶",
+     "amount": -185,
+     "stock": false
+    },
+    {
+     "time": "20:30",
+     "category": "娛樂",
+     "note": "晚上去饒河夜市撈魚，玩了四次，撈到的魚全部放回去，老闆說我是職業的。",
+     "amount": -200,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 63750,
+   "stock_pnl": -1486
+  },
+  "2026-12-08": {
+   "income": 0,
+   "expense": 30120,
+   "items": [
+    {
+     "time": "08:30",
+     "category": "吃的",
+     "note": "早餐：在家附近吃了便利商店的飯糰和熱拿鐵",
+     "amount": -75,
+     "stock": false
+    },
+    {
+     "time": "11:00",
+     "category": "機票",
+     "note": "訂了機票：長榮航空 BR116 桃園 → 札幌新千歲，來回 NT$ 13,600",
+     "amount": -13600,
+     "stock": false
+    },
+    {
+     "time": "11:20",
+     "category": "住宿",
+     "note": "訂了 札幌大通公園旁的商務旅館，住 5 晚，共 NT$ 16,000",
+     "amount": -16000,
+     "stock": false
+    },
+    {
+     "time": "12:30",
+     "category": "吃的",
+     "note": "午餐：在家附近吃了一碗紅燒牛肉麵",
+     "amount": -130,
+     "stock": false
+    },
+    {
+     "time": "18:45",
+     "category": "吃的",
+     "note": "晚餐：在家附近吃了巷口的乾麵和餛飩湯",
+     "amount": -315,
+     "stock": false
+    }
+   ],
+   "stock_buy": 0,
+   "stock_sell": 0,
+   "stock_pnl": 0
+  }
+ }
+}

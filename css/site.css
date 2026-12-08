@@ -1,0 +1,155 @@
+/* 小怯的旅行日誌：全站樣式（顏色變數在最上面，深色模式跟著系統） */
+:root {
+  color-scheme: light;
+  --surface-0: #f4f6f9; --surface-1: #ffffff; --border: #e3e7ee;
+  --text-primary: #191919; --text-secondary: #666666; --grid: #eceff3;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+  --series-5: #ee7fac; --series-6: #6a4ce2; --series-other: #9aa0a6; --accent: #1f5fae;
+  --up: #d33b3b; --down: #148a3b;   /* 台灣習慣：紅漲綠跌 */
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --surface-0: #111214; --surface-1: #191919; --border: #2c2f34;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #26292e;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05;
+    --series-5: #e24d8b; --series-6: #9887ef; --series-other: #6b7076;
+    --accent: #6aa8f0; --up: #f06565; --down: #3cc46a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+       font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 4px 0 0; color: var(--text-secondary); font-size: 13px; }
+.testflag { margin: 8px 0; padding: 6px 10px; border-radius: 8px; background: #5a4300; color: #ffe08a; font-size: 13px; }
+.intro { margin: 12px 0 0; font-size: 15px; line-height: 1.7; }
+.intro p { margin: 0; color: var(--text-primary); font-size: 15px; }
+.intro .mood { margin-top: 6px; color: var(--text-secondary); font-style: italic; }
+nav { display: flex; gap: 6px; margin: 16px 0 20px; border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; background: var(--surface-0); z-index: 5; }
+nav a { padding: 10px 14px; color: var(--text-secondary); text-decoration: none; font-weight: 550;
+        border-bottom: 2px solid transparent; margin-bottom: -1px; }
+nav a.on { color: var(--text-primary); border-bottom-color: var(--accent); }
+.page[hidden] { display: none; }
+.card, .tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+.card { margin-bottom: 12px; }
+.card h2 { font-size: 15px; margin: 0 0 10px; }
+.muted { color: var(--text-secondary); }
+.empty { color: var(--text-secondary); font-size: 14px; padding: 8px 0; }
+
+/* 日誌 */
+.post { margin-bottom: 18px; }
+.post .when { color: var(--text-secondary); font-size: 13px; margin-bottom: 10px; }
+.photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+.photos img { width: 100%; display: block; border-radius: 8px; border: 1px solid var(--border); }
+.caption { white-space: pre-wrap; margin: 12px 0 0; }
+#more { display: block; margin: 8px auto; padding: 8px 18px; border-radius: 8px; border: 1px solid var(--border);
+        background: var(--surface-1); color: var(--text-primary); font: inherit; cursor: pointer; }
+#more[hidden] { display: none; }
+
+/* 旅程 */
+.md h1 { font-size: 20px; margin: 0 0 8px; }
+.md h2 { font-size: 16px; margin: 18px 0 6px; padding-top: 10px; border-top: 1px solid var(--grid); }
+.md ul { padding-left: 20px; margin: 6px 0; }
+.md p { margin: 6px 0; }
+.checks { list-style: none; padding: 0; margin: 12px 0 0; font-size: 14px; }
+.checks li { padding: 2px 0; }
+#trip-bookings { overflow-x: auto; }
+#trip-bookings a, .md a { color: var(--accent); }
+.src { font-size: 12px; margin-top: 2px; }
+.teaser { border-left: 4px solid var(--accent); }
+.teaser-title { font-size: 18px; font-weight: 650; margin: 2px 0; }
+.teaser-title a { color: var(--text-primary); text-decoration: none; }
+.now-doing { margin-top: 8px; }
+.btn { display: inline-block; margin-top: 10px; padding: 6px 14px; border-radius: 8px; border: 1px solid var(--accent);
+       color: var(--accent); text-decoration: none; font-size: 14px; }
+.trip-badge { display: inline-block; margin-bottom: 10px; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 650;
+              color: var(--accent); border: 1px dashed var(--accent); }
+.trip-badge.now { border-style: solid; }
+.card.planned { border: 2px dashed var(--accent); }   /* 預計的行程：虛線框，跟正在進行的旅程分得出來 */
+.src a { color: var(--text-secondary) !important; }
+details { margin-bottom: 10px; }
+
+/* 地圖 */
+#map { height: min(70vh, 620px); border-radius: 12px; border: 1px solid var(--border); }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--text-secondary); margin: 10px 2px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; border: 2px solid #fff; box-shadow: 0 0 0 1px #0003; }
+.line { width: 22px; height: 0; border-top: 2px solid var(--series-1); display: inline-block; }
+.line.dash { border-top-style: dashed; }
+.pin-now img { width: 44px; height: 44px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 1px 4px #0008; display: block; }
+.legend img { width: 18px; height: 18px; border-radius: 50%; }
+.leaflet-popup-content { font: 13px/1.5 system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; margin: 10px 12px; }
+.leaflet-popup-content img { width: 220px; border-radius: 6px; display: block; margin-top: 6px; }
+.leaflet-popup-content b { font-size: 14px; }
+#place-list td:first-child { cursor: pointer; color: var(--accent); }
+details summary { cursor: pointer; font-weight: 550; }
+
+/* 錢包 */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 12px; }
+.tile .label { color: var(--text-secondary); font-size: 13px; }
+.tile .value { font-size: 24px; font-weight: 650; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.tile .sub { color: var(--text-secondary); font-size: 12px; margin-top: 2px; }
+.grid2 { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 760px) { .grid2 { grid-template-columns: 3fr 2fr; } }
+.chart { position: relative; height: 240px; } .chart.tall { height: 300px; } .small { font-size: 13px; }
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 500; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.up { color: var(--up); } .down { color: var(--down); } .nowrap { white-space: nowrap; }
+.trip-posts { padding-left: 18px; } .trip-posts li { margin: 6px 0; } .trip-posts .muted { display: block; font-size: 13px; }
+.cal-head { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 8px 0; }
+.cal-head button { background: none; border: 1px solid var(--border); color: var(--text-primary);
+  border-radius: 8px; padding: 2px 10px; cursor: pointer; font: inherit; }
+.cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.cal-w { text-align: center; color: var(--text-secondary); font-size: 12px; padding: 4px 0; }
+.cal-d { min-height: 62px; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 4px 6px;
+  background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px; color: var(--text-primary);
+  font: inherit; font-size: 12px; cursor: pointer; text-align: left; font-variant-numeric: tabular-nums; overflow: hidden; }
+.cal-d .n { font-size: 13px; color: var(--text-secondary); } .cal-d.none { opacity: .45; }
+.cal-d.sel { outline: 2px solid var(--series-1); outline-offset: -1px; }
+#cal-day h3 { margin: 16px 0 4px; } .day-sum { margin-bottom: 8px; color: var(--text-secondary); }
+@media (max-width: 560px) { .cal-d { min-height: 48px; font-size: 10px; padding: 3px; } }
+
+/* 手機：表格放進可以左右滑的框（頁面本身不會被撐寬）；已訂的交通與住宿改成一筆一張小卡 */
+.grid2 > * { min-width: 0; }
+.md, .src { overflow-wrap: anywhere; }
+.src a { white-space: nowrap; }
+nav a { white-space: nowrap; }
+.tile { container-type: inline-size; min-width: 0; }   /* 金額大小跟著格子本身的寬度走，不是跟螢幕 */
+.tile .value { font-size: clamp(15px, 12.5cqi, 24px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.scroll-x > table { min-width: 620px; }
+#trades > table { min-width: 780px; }   /* 理由那一欄夠寬，列才不會被撐得很高 */
+#trades.capped { overflow-y: auto; }   /* 超過 5 筆：框裡上下滑，表頭固定 */
+#trades.capped thead th { position: sticky; top: 0; z-index: 1; background: var(--surface-1); }
+.swipe-hint { display: none; font-size: 12px; color: var(--text-secondary); margin: 6px 0 2px; }
+@media (max-width: 640px) {
+  nav a { padding: 10px 9px; }
+  .swipe-hint { display: block; }
+  #trip-bookings thead { display: none; }
+  #trip-bookings table, #trip-bookings tbody { display: block; }
+  #trip-bookings tr { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; column-gap: 8px; row-gap: 2px;
+                      padding: 10px 0; border-bottom: 1px solid var(--grid); }
+  #trip-bookings td { display: block; border: 0; padding: 0; }
+  #trip-bookings td:nth-child(1) { grid-row: 1 / span 3; }
+  #trip-bookings td:nth-child(2), #trip-bookings td:nth-child(3) { grid-column: 2 / 4; }
+  #trip-bookings td:nth-child(4) { grid-column: 2; white-space: normal !important; color: var(--text-secondary); }
+  #trip-bookings td:nth-child(5) { grid-column: 3; }
+}
+
+/* 👥 follower：每位朋友一張名片（橫的長方形，頭貼在左、名字和三句簡介在右） */
+.friends-link { margin-top: 8px !important; font-size: 14px !important; }
+.friends-link a { color: var(--accent); text-decoration: none; }
+.page-title { font-size: 18px; margin: 4px 0 12px; }
+.friends { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); grid-auto-rows: 1fr; gap: 12px; }
+.namecard { display: flex; align-items: center; gap: 16px; padding: 16px 18px; border: 1px solid var(--border); border-radius: 10px; }
+.nc-avatar { width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; }
+.nc-initial { display: grid; place-items: center; font-size: 28px; font-weight: 650; color: var(--accent); background: rgba(127,127,127,.12); }
+.namecard h3 { font-size: 17px; margin: 0 0 4px; }
+.nc-tag { font-size: 12px; font-weight: 400; color: var(--text-secondary); border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; margin-left: 4px; vertical-align: 2px; }
+.namecard p { margin: 0; font-size: 14px; line-height: 1.6; }

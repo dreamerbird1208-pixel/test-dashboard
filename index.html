@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小怯的旅行日誌</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.4/dist/purify.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="css/site.css?v=3fa19232">
+</head>
+<body>
+<main>
+  <header>
+    <h1><img src="avatar.png" alt="" style="width:30px;height:30px;vertical-align:-6px;margin-right:6px">小怯的旅行日誌</h1>
+    <p id="testflag" class="testflag" hidden>🧪 測試資料：這是測試用的假紀錄，不是小怯真的發生的事</p>
+    <p id="meta">讀取中…</p>
+    <div id="intro" class="intro" hidden></div>
+  </header>
+  <nav>
+    <a href="#blog" data-page="blog">📝 日誌</a>
+    <a href="#trip" data-page="trip">🗺️ 旅程</a>
+    <a href="#map" data-page="map">📍 地圖</a>
+    <a href="#money" data-page="money">💰 錢包</a>
+  </nav>
+
+  <!-- 📝 日誌 -->
+  <section class="page" id="page-blog">
+    <div id="posts"></div>
+    <button id="more" hidden>看更早的</button>
+  </section>
+
+  <!-- 🗺️ 旅程 -->
+  <section class="page" id="page-trip" hidden>
+    <p id="trip-back" hidden><a href="#trip">← 回到旅程</a></p>
+    <div class="card teaser" id="trip-teaser" hidden></div>   <!-- 下一趟預告：只放摘要和連結，點進去（#trip/next）才看完整規劃 -->
+    <div class="card" id="trip-now-card" hidden></div>   <!-- 小怯現在：在幹嘛、在哪、最近做的事 -->
+    <div class="card" id="trip-main"><div class="md" id="trip-current"></div></div>
+    <div class="card" id="trip-book"><h2>✈️ 已訂的交通與住宿</h2><div id="trip-bookings"></div>
+      <ul class="checks" id="trip-checks"></ul></div>
+    <div class="card"><h2>📚 去過的旅程</h2><div id="trip-past"></div></div>
+  </section>
+
+  <!-- 👥 follower（不在分頁列上，從自介下面的連結進來）：朋友的名片 -->
+  <section class="page" id="page-friends" hidden>
+    <p><a href="#blog">← 回到日誌</a></p>
+    <h2 class="page-title">👥 follower</h2>
+    <div class="friends" id="friend-list"></div>
+  </section>
+
+  <!-- 📍 地圖 -->
+  <section class="page" id="page-map" hidden>
+    <div id="map" role="region" aria-label="小怯的所在位置與去過的地方"></div>
+    <div class="legend">
+      <span><img src="avatar.png" alt="">現在在這裡</span>
+      <span><i class="dot" style="background:#257de0"></i>去過的地方（點圖釘看詳情）</span>
+      <span><i class="line"></i>搭過的長途交通</span>
+      <span><i class="line dash"></i>已訂、還沒出發</span>
+    </div>
+    <section class="card">
+      <h2>去過的地方</h2>
+      <table>
+        <thead><tr><th>地點</th><th>去過的時間</th></tr></thead>
+        <tbody id="place-list"></tbody>
+      </table>
+    </section>
+  </section>
+
+  <!-- 💰 錢包 -->
+  <section class="page" id="page-money" hidden>
+    <section class="tiles">
+      <div class="tile"><div class="label">總資產</div><div class="value" id="net"></div><div class="sub" id="net-sub"></div></div>
+      <div class="tile"><div class="label">💵 現金</div><div class="value" id="cash"></div></div>
+      <div class="tile"><div class="label">🏦 銀行</div><div class="value" id="bank"></div></div>
+      <div class="tile"><div class="label">📈 股票</div><div class="value" id="stocks"></div><div class="sub" id="stocks-sub"></div></div>
+      <div class="tile"><div class="label">這個月花了</div><div class="value" id="month"></div><div class="sub" id="month-sub"></div></div>
+    </section>
+    <div class="grid2">
+      <section class="card">
+        <h2>總資產變化（每天結束時，含股票）</h2>
+        <div class="chart"><canvas id="history" aria-label="每天總資產折線圖"></canvas></div>
+      </section>
+      <section class="card">
+        <h2>這個月花在哪</h2>
+        <div class="chart"><canvas id="cats" aria-label="本月各類別花費圓餅圖"></canvas></div>
+        <div class="empty" id="cats-empty" hidden>這個月還沒有花錢。</div>
+      </section>
+    </div>
+    <div id="stock-markets"></div>   <!-- 台股、美股各一張卡片：最近一個月的漲跌折線 + 持股表 -->
+    <section class="card"><h2>🧾 股票交易紀錄</h2><p class="swipe-hint">← 表格可以左右滑動 →</p><div id="trades" class="scroll-x"></div><p class="muted small" id="trades-more" hidden></p></section>
+    <section class="card">
+      <h2>最近 30 天每天花了多少</h2>
+      <div class="chart"><canvas id="daily" aria-label="每天支出長條圖"></canvas></div>
+    </section>
+    <section class="card">
+      <h2>📅 每天的收支</h2>
+      <div class="cal-head">
+        <button id="cal-prev" aria-label="上個月">‹</button><b id="cal-title"></b><button id="cal-next" aria-label="下個月">›</button>
+      </div>
+      <div class="cal" id="cal"></div>
+      <div id="cal-day"></div>
+    </section>
+  </section>
+</main>
+
+<!-- 每個分頁的程式各一個檔案；app.js 負責切換分頁，要放最後 -->
+<script src="js/common.js?v=3fa19232" defer></script>
+<script src="js/blog.js?v=3fa19232" defer></script>
+<script src="js/trip.js?v=3fa19232" defer></script>
+<script src="js/map.js?v=3fa19232" defer></script>
+<script src="js/money.js?v=3fa19232" defer></script>
+<script src="js/friends.js?v=3fa19232" defer></script>
+<script src="js/app.js?v=3fa19232" defer></script>
+</body>
+</html>
